@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "City of Dallas Online Learning Management System",
+    "descriptor": "A comprehensive LMS for the City of Dallas, facilitating online education and training with robust user management, course management, reporting, integration, and support capabilities."
+  },
+  "schedule": {
+    "build_start": "2026-11-17",
+    "build_end": "2026-12-10",
+    "demo_day": "2026-12-10",
+    "demo_release_key": "r4"
+  },
+  "releases": [
+    {
+      "key": "r0",
+      "name": "Initial Setup and Compliance",
+      "starts_on": "2026-11-17",
+      "ends_on": "2026-11-20",
+      "story_ids": ["STORY-000", "STORY-001", "STORY-002", "STORY-003", "STORY-012", "STORY-013"],
+      "is_demo_target": false
+    },
+    {
+      "key": "r1",
+      "name": "Course Management and Live Lectures",
+      "starts_on": "2026-11-21",
+      "ends_on": "2026-11-25",
+      "story_ids": ["STORY-004", "STORY-005", "STORY-014", "STORY-018"],
+      "is_demo_target": false
+    },
+    {
+      "key": "r2",
+      "name": "Reporting and Analytics",
+      "starts_on": "2026-11-27",
+      "ends_on": "2026-11-30",
+      "story_ids": ["STORY-006", "STORY-007"],
+      "is_demo_target": false
+    },
+    {
+      "key": "r3",
+      "name": "Integration and Support",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-05",
+      "story_ids": ["STORY-008", "STORY-009", "STORY-015", "STORY-019"],
+      "is_demo_target": false
+    },
+    {
+      "key": "r4",
+      "name": "Performance Monitoring and Training",
+      "starts_on": "2026-12-06",
+      "ends_on": "2026-12-10",
+      "story_ids": ["STORY-010", "STORY-011", "STORY-016", "STORY-017"],
+      "is_demo_target": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "STORY-000",
+      "title": "Build your Command Center",
+      "release": "r0",
+      "narrative": "As a builder, I want one page that shows what I am building and how far along it is, so that I can see my own project and demo from it.",
+      "due_on": "2026-11-20",
+      "due_baseline_on": "2026-11-20",
+      "points_possible": 40,
+      "acceptance_criteria": [
+        "Given the Command Center, when it is opened, then every tab is reachable and every card drills down one level.",
+        "Given sample mode, when any tab is shown, then the sample data is visibly labelled as sample.",
+        "Given the Command Center, when any tab renders, then .colaberry/plan.json and .colaberry/progress.json are both committed in this repo and every tab reads its content from them at runtime rather than from hard-coded values.",
+        "Given the Command Center, when any tab is shown, then .colaberry/manifest.json is committed in this repo and every tab shows how old that data is and warns when the age exceeds a week.",
+        "Trust — no tab shows a number, a connection or a result the project has not actually produced."
+      ]
+    },
+    { "id": "STORY-001", "title": "Implement User Management System", "release": "r0", "narrative": null, "due_on": "2026-11-17", "due_baseline_on": "2026-11-17", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-002", "title": "Ensure Compliance with City Codes", "release": "r0", "narrative": null, "due_on": "2026-11-17", "due_baseline_on": "2026-11-17", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-003", "title": "Generate Initial Reports", "release": "r0", "narrative": null, "due_on": "2026-11-18", "due_baseline_on": "2026-11-18", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-012", "title": "Obtain Necessary Permits and Disclose Conflicts", "release": "r0", "narrative": null, "due_on": "2026-11-19", "due_baseline_on": "2026-11-19", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-013", "title": "Implement Escalation Matrix and Termination Protocols", "release": "r0", "narrative": null, "due_on": "2026-11-20", "due_baseline_on": "2026-11-20", "points_possible": null, "acceptance_criteria": [] },
+
+    { "id": "STORY-004", "title": "Implement Course Management", "release": "r1", "narrative": null, "due_on": "2026-11-21", "due_baseline_on": "2026-11-21", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-005", "title": "Enable Live Online Lectures", "release": "r1", "narrative": null, "due_on": "2026-11-23", "due_baseline_on": "2026-11-23", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-014", "title": "Provide LMS Performance Specifications and Samples", "release": "r1", "narrative": null, "due_on": "2026-11-24", "due_baseline_on": "2026-11-24", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-018", "title": "Ensure Proposals Reflect Best Terms", "release": "r1", "narrative": null, "due_on": "2026-11-25", "due_baseline_on": "2026-11-25", "points_possible": null, "acceptance_criteria": [] },
+
+    { "id": "STORY-006", "title": "Enhance Reporting with Historical Data", "release": "r2", "narrative": null, "due_on": "2026-11-27", "due_baseline_on": "2026-11-27", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-007", "title": "Provide Compliance Reports", "release": "r2", "narrative": null, "due_on": "2026-11-30", "due_baseline_on": "2026-11-30", "points_possible": null, "acceptance_criteria": [] },
+
+    { "id": "STORY-008", "title": "Integrate with City Platforms", "release": "r3", "narrative": null, "due_on": "2026-12-01", "due_baseline_on": "2026-12-01", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-009", "title": "Assign Dedicated Technical Support", "release": "r3", "narrative": null, "due_on": "2026-12-02", "due_baseline_on": "2026-12-02", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-015", "title": "Align LMS with City of Dallas' Technology Reference Architecture", "release": "r3", "narrative": null, "due_on": "2026-12-03", "due_baseline_on": "2026-12-03", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-019", "title": "Implement Force Majeure Clause Handling", "release": "r3", "narrative": null, "due_on": "2026-12-05", "due_baseline_on": "2026-12-05", "points_possible": null, "acceptance_criteria": [] },
+
+    { "id": "STORY-010", "title": "Implement Performance Monitoring Dashboards", "release": "r4", "narrative": null, "due_on": "2026-12-06", "due_baseline_on": "2026-12-06", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-011", "title": "Conduct User Training Sessions", "release": "r4", "narrative": null, "due_on": "2026-12-07", "due_baseline_on": "2026-12-07", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-016", "title": "Enable Enterprise-wide Digital Services", "release": "r4", "narrative": null, "due_on": "2026-12-08", "due_baseline_on": "2026-12-08", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-017", "title": "Provide End-to-End Architecture Diagram", "release": "r4", "narrative": null, "due_on": "2026-12-10", "due_baseline_on": "2026-12-10", "points_possible": null, "acceptance_criteria": [] }
+  ],
+  "requirements": [
+    { "id": "REQ-010", "statement": "Contractor must obtain necessary permits required by City ordinance or State or Federal law before commencing services.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-012"] },
+    { "id": "REQ-013", "statement": "The LMS must comply with all applicable City codes and ordinances, and State and Federal laws.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-002"] },
+    { "id": "REQ-014", "statement": "Contractor must maintain independent contractor status and not be an agent or employee of the City.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-002"] },
+    { "id": "REQ-016", "statement": "Contractor's actions must not make them an agent or employee of the City, nor eligible for City employee benefits.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-002"] },
+    { "id": "REQ-022", "statement": "City may terminate the contract with at least ten days' notice for cause or convenience.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-013"] },
+    { "id": "REQ-025", "statement": "Contractor must disclose any significant outside interests that may conflict with contract performance.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-012"] },
+    { "id": "REQ-037", "statement": "The LMS must ensure non-discrimination in employment based on race, age, color, and other protected characteristics.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-002"] },
+    { "id": "REQ-038", "statement": "The LMS must take affirmative action to ensure non-discriminatory employment practices.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-002"] },
+    { "id": "REQ-047", "statement": "Payments and settlements must be subject to City audit rights.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-007"] },
+    { "id": "REQ-076", "statement": "The LMS must provide live, online lectures within the platform.", "kind": "FUNC", "priority": "must", "cluster": "course_delivery", "fulfilled_by": ["STORY-005"] },
+    { "id": "REQ-078", "statement": "The LMS must generate reports in PDF and Excel formats.", "kind": "FUNC", "priority": "must", "cluster": "reporting", "fulfilled_by": ["STORY-003", "STORY-006"] },
+    { "id": "REQ-079", "statement": "The LMS must track historical performance data.", "kind": "FUNC", "priority": "must", "cluster": "reporting", "fulfilled_by": ["STORY-006"] },
+    { "id": "REQ-082", "statement": "A dedicated technical support individual must be assigned to the DFR account.", "kind": "FUNC", "priority": "must", "cluster": "support", "fulfilled_by": ["STORY-009"] },
+    { "id": "REQ-084", "statement": "The LMS must support seamless integration with existing platforms used by the City of Dallas.", "kind": "FUNC", "priority": "must", "cluster": "integration", "fulfilled_by": ["STORY-008"] },
+    { "id": "REQ-088", "statement": "The LMS must include performance metrics and dashboards for monitoring contractor performance.", "kind": "FUNC", "priority": "must", "cluster": "performance_monitoring", "fulfilled_by": ["STORY-010"] },
+    { "id": "REQ-098", "statement": "The LMS must provide comprehensive training sessions for users, covering site access and navigation.", "kind": "FUNC", "priority": "must", "cluster": "training", "fulfilled_by": ["STORY-011"] },
+    { "id": "REQ-115", "statement": "An escalation matrix must include key contacts available 24/7 for critical issues.", "kind": "SAFE", "priority": "must", "cluster": "support_and_escalation", "fulfilled_by": ["STORY-013"] },
+    { "id": "REQ-119", "statement": "The LMS must provide samples of performance specifications, SLA, and security reports.", "kind": "FUNC", "priority": "must", "cluster": "reporting", "fulfilled_by": ["STORY-014"] },
+    { "id": "REQ-121", "statement": "The LMS must include network integration, user training, and driver updates.", "kind": "FUNC", "priority": "must", "cluster": "integration_and_training", "fulfilled_by": ["STORY-008", "STORY-011"] },
+    { "id": "REQ-136", "statement": "Proposals must reflect the best terms from both a technical and pricing standpoint.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-018"] },
+    { "id": "REQ-188", "statement": "Contract obligations may be excused due to uncontrollable events like acts of God or civil riots.", "kind": "SAFE", "priority": "must", "cluster": "compliance_and_contract", "fulfilled_by": ["STORY-019"] },
+    { "id": "REQ-190", "statement": "The LMS must align with the City of Dallas' Technology Reference Architecture.", "kind": "SAFE", "priority": "must", "cluster": "architecture_alignment", "fulfilled_by": ["STORY-015"] },
+    { "id": "REQ-195", "statement": "Evaluation will be based on completeness and alignment with the City of Dallas' Reference Architecture.", "kind": "SAFE", "priority": "must", "cluster": "architecture_alignment", "fulfilled_by": ["STORY-015", "STORY-017"] },
+    { "id": "REQ-197", "statement": "Digital services must enable software or business applications across the enterprise.", "kind": "FUNC", "priority": "must", "cluster": "integration", "fulfilled_by": ["STORY-016"] },
+    { "id": "REQ-199", "statement": "The vendor must provide an end-to-end architecture diagram of the proposed solution.", "kind": "FUNC", "priority": "must", "cluster": "architecture_alignment", "fulfilled_by": ["STORY-017"] }
+  ],
+  "agents": [],
+  "derived": {
+    "measures": [],
+    "roles": ["administrator", "contractor", "instructor", "learner", "compliance officer", "system integrator"],
+    "guardrails": [
+      { "id": "REQ-010", "statement": "Contractor must obtain necessary permits required by City ordinance or State or Federal law before commencing services." },
+      { "id": "REQ-013", "statement": "The LMS must comply with all applicable City codes and ordinances, and State and Federal laws." },
+      { "id": "REQ-014", "statement": "Contractor must maintain independent contractor status and not be an agent or employee of the City." },
+      { "id": "REQ-016", "statement": "Contractor's actions must not make them an agent or employee of the City, nor eligible for City employee benefits." },
+      { "id": "REQ-022", "statement": "City may terminate the contract with at least ten days' notice for cause or convenience." },
+      { "id": "REQ-025", "statement": "Contractor must disclose any significant outside interests that may conflict with contract performance." },
+      { "id": "REQ-037", "statement": "The LMS must ensure non-discrimination in employment based on race, age, color, and other protected characteristics." },
+      { "id": "REQ-038", "statement": "The LMS must take affirmative action to ensure non-discriminatory employment practices." },
+      { "id": "REQ-047", "statement": "Payments and settlements must be subject to City audit rights." },
+      { "id": "REQ-115", "statement": "An escalation matrix must include key contacts available 24/7 for critical issues." },
+      { "id": "REQ-136", "statement": "Proposals must reflect the best terms from both a technical and pricing standpoint." },
+      { "id": "REQ-188", "statement": "Contract obligations may be excused due to uncontrollable events like acts of God or civil riots." },
+      { "id": "REQ-190", "statement": "The LMS must align with the City of Dallas' Technology Reference Architecture." },
+      { "id": "REQ-195", "statement": "Evaluation will be based on completeness and alignment with the City of Dallas' Reference Architecture." }
+    ],
+    "systems": [],
+    "owners": [
+      { "role": "Administrator", "story_ids": ["STORY-001", "STORY-003", "STORY-006"] },
+      { "role": "Contractor", "story_ids": ["STORY-002", "STORY-012"] },
+      { "role": "Instructor", "story_ids": ["STORY-004"] },
+      { "role": "Learner", "story_ids": ["STORY-005"] },
+      { "role": "Compliance Officer", "story_ids": ["STORY-007"] },
+      { "role": "System Integrator", "story_ids": ["STORY-008"] },
+      { "role": "Support Manager", "story_ids": ["STORY-009"] },
+      { "role": "Performance Manager", "story_ids": ["STORY-010"] },
+      { "role": "Training Coordinator", "story_ids": ["STORY-011"] },
+      { "role": "City Official", "story_ids": ["STORY-013"] },
+      { "role": "System Administrator", "story_ids": ["STORY-014"] },
+      { "role": "System Architect", "story_ids": ["STORY-015"] },
+      { "role": "Digital Services Manager", "story_ids": ["STORY-016"] },
+      { "role": "Vendor", "story_ids": ["STORY-017"] },
+      { "role": "Proposal Manager", "story_ids": ["STORY-018"] },
+      { "role": "Contract Manager", "story_ids": ["STORY-019"] }
+    ],
+    "data_model": [
+      { "entity": "User", "fields": ["id", "name", "email", "role", "status"], "relationships": ["has many Enrollments", "has many SupportTickets"] },
+      { "entity": "Course", "fields": ["id", "title", "description", "instructor_id", "status"], "relationships": ["belongs to Instructor (User)", "has many Enrollments", "has many LiveSessions"] },
+      { "entity": "Enrollment", "fields": ["id", "user_id", "course_id", "enrolled_on", "completion_status"], "relationships": ["belongs to User", "belongs to Course"] },
+      { "entity": "LiveSession", "fields": ["id", "course_id", "scheduled_at", "platform_link", "recording_url"], "relationships": ["belongs to Course"] },
+      { "entity": "Report", "fields": ["id", "type", "format", "generated_at", "generated_by"], "relationships": ["references Course or User data"] },
+      { "entity": "Permit", "fields": ["id", "contractor_id", "issuing_authority", "obtained_on"], "relationships": ["belongs to Contractor"] },
+      { "entity": "ConflictDisclosure", "fields": ["id", "contractor_id", "description", "disclosed_on"], "relationships": ["belongs to Contractor"] },
+      { "entity": "EscalationContact", "fields": ["id", "name", "role", "availability", "contact_method"], "relationships": ["none yet"] },
+      { "entity": "ComplianceRecord", "fields": ["id", "requirement_id", "status", "evidence_ref"], "relationships": ["belongs to Requirement"] },
+      { "entity": "Integration", "fields": ["id", "system_name", "status", "last_checked_at"], "relationships": ["none yet"] },
+      { "entity": "SupportTicket", "fields": ["id", "user_id", "subject", "status", "assigned_to"], "relationships": ["belongs to User"] },
+      { "entity": "PerformanceMetric", "fields": ["id", "metric_name", "value", "recorded_at"], "relationships": ["none yet"] },
+      { "entity": "TrainingSession", "fields": ["id", "topic", "scheduled_at", "attendee_ids"], "relationships": ["has many Users as attendees"] },
+      { "entity": "ArchitectureDiagram", "fields": ["id", "version", "file_url", "submitted_on"], "relationships": ["none yet"] }
+    ],
+    "counts": {
+      "agents_by_autonomy": {}
+    }
+  }
+}
