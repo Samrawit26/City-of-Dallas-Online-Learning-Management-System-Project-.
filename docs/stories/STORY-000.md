@@ -26,7 +26,34 @@
 
 ## Build status (as of this commit)
 
-- Overview tab: built, reading live from `.colaberry/plan.json` and `.colaberry/progress.json`.
-- Outcomes, Users & Use Cases, Guardrails, Systems, Project Management, AI Agents, Knowledge Base, Data Model tabs: present and reachable, showing a "not built yet" state per the brief's pause-at-Overview instruction.
-- No acceptance criterion below is ticked yet in `.colaberry/progress.json` — criterion 1 explicitly cannot be true until all nine tabs are actually built, not just reachable.
-- Say **build the rest** to continue past this checkpoint.
+All nine tabs are built and reading live from `.colaberry/plan.json`, `.colaberry/progress.json`
+and `.colaberry/manifest.json`:
+
+- **Overview** — project identity, term position, totals (empty state until the portal writes `progress.totals`).
+- **Outcomes** — empty state in Real mode (no measures defined yet); Sample mode shows 3 illustrative, labelled measures.
+- **Users & Use Case** — the 6 plan roles, each drilling into any matching story narrative plus its `derived.owners` cross-reference.
+- **Guardrails** — the 14 SAFE requirements, each showing whether its linked stories' criteria are submitted.
+- **Systems** — empty state in Real mode (no systems named); Sample mode shows 2 illustrative systems, dot always grey.
+- **Project Management** — a release Gantt plus a full task table with due/baseline dates and live status, each task drilling into its own detail.
+- **AI Agents** — built from story ownership (`derived.owners`), explicitly labelled as owners rather than scoped agents; "no runs recorded".
+- **Knowledge Base** — the full requirements traceability table (gaps flagged) plus a local keyword search over the committed JSON (not an AI call).
+- **Data Model** — a first-pass, requirements-derived entity list, explicitly flagged as a starting point.
+
+All 5 acceptance criteria are now ticked `true` in `.colaberry/progress.json` — each verified by
+reading the code in `assets/app.js`, not assumed:
+
+1. Every tab is reachable from the nav; every list-view card is wrapped in a link to a detail
+   view (fixed one real gap found during review: the Systems tab's cards were plain, non-clickable
+   `<div>`s until this pass).
+2. Every tab that substitutes illustrative content in Sample mode renders a visible SAMPLE banner
+   and/or tag; tabs whose content is identical in both modes (Users, AI Agents, Knowledge Base,
+   Data Model) have nothing sample-specific to mislabel.
+3. No plan or progress content is hard-coded; only the Sample-mode illustrative constants are
+   (by design, and always shown behind a SAMPLE label).
+4. The "Data as of" stamp with staleness warning renders in the page header, present on every tab.
+5. Real mode never claims a number, connection or result the repo hasn't produced: Outcomes/Systems
+   show honest empty states, Guardrails/Knowledge Base compute coverage from real `progress.json`
+   criteria only, Agents says "no runs recorded" literally.
+
+Not done yet: Step 1 (push webhook — `gh` CLI unavailable in this environment) and Step 4
+(GitHub Pages — not yet requested).

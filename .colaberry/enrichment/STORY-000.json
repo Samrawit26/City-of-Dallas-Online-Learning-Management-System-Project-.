@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1",
+  "projectId": "aaa8c980-60e9-4839-9abe-fe1fee856cf3",
+  "storyId": "STORY-000",
+  "projectTruthBaseRevision": 0,
+  "observedAt": "2026-12-11T21:48:20Z",
+  "sourceCommitSha": "b129697",
+  "factProposals": [
+    {
+      "dimension": "delivery_profile",
+      "value": "The Command Center is a static site with no backend or API; all plan/progress/manifest data ships as JSON files committed to the repo and fetched at runtime.",
+      "evidence": "assets/app.js#L48-L72 (fetchJSON/loadData)"
+    },
+    {
+      "dimension": "systems",
+      "value": "No external system is connected or named yet; the Systems tab renders an explicit empty state in Real mode.",
+      "evidence": ".colaberry/plan.json (derived.systems: []); assets/app.js (renderSystems)"
+    },
+    {
+      "dimension": "constraints",
+      "value": "Fetching .colaberry/*.json fails when index.html is opened directly from disk (file://) — the page must be served over http (e.g. GitHub Pages, or a local static server) for any tab to load data.",
+      "evidence": "assets/app.js (render(), loadError branch)"
+    },
+    {
+      "dimension": "assumptions",
+      "value": "Requirement-to-story traceability (plan.requirements[].fulfilled_by) and the first-pass data model (plan.derived.data_model) were inferred by matching requirement/story topic, since the original brief did not give an explicit mapping. Flagged for review in docs/stories/STORY-000.md.",
+      "evidence": ".colaberry/plan.json; docs/stories/STORY-000.md"
+    }
+  ],
+  "decisions": [
+    {
+      "statement": "A story's displayed status (not_started / in_progress / submitted) is derived purely from the count of true criteria in progress.json, rather than reading a separate verification.state field.",
+      "rationale": "progress.json as written by the builder only ever carries criteria; a verification object would be something the portal adds after reading commits, and no sync has happened yet, so no such field exists to read.",
+      "evidence": "assets/app.js#L131-L138 (realStoryState)"
+    },
+    {
+      "statement": "Sample mode uses hand-authored illustrative constants (SAMPLE_STORY_STATES, SAMPLE_TOTALS, SAMPLE_MEASURES, SAMPLE_SYSTEMS) rather than deriving samples from the real plan, and always shows a visible SAMPLE label wherever they appear.",
+      "rationale": "the real plan currently has almost no measures, systems or story completions to showcase the tab shapes with.",
+      "evidence": "assets/app.js#L29-L41"
+    }
+  ],
+  "limitations": [
+    {
+      "statement": "The Knowledge Base search panel is a local keyword search over the committed JSON, not an AI-backed Q&A — it never calls an external model, and says so implicitly by only ever citing data already on the page.",
+      "evidence": "assets/app.js#L517-L528 (runKbSearch)"
+    },
+    {
+      "statement": "Step 1 (push webhook registration) was not completed: the GitHub CLI (gh) is not installed in this environment.",
+      "evidence": "shell: 'gh: command not found'"
+    },
+    {
+      "statement": "Step 4 (GitHub Pages) has not been turned on.",
+      "evidence": "not run"
+    }
+  ],
+  "demonstrationEvidence": [
+    {
+      "kind": "manual",
+      "ref": "JSON validated with `python -c json.load(...)` on all three .colaberry files; assets/app.js checked with `node --check` after every edit. No in-browser render was possible — a background local server was blocked by the sandbox."
+    }
+  ],
+  "measurementEvents": []
+}
