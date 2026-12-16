@@ -12,6 +12,7 @@
   --color-warning: #b76e00;
   --color-danger: #c23b3b;
   --color-grey-dot: #9aa3af;
+  --color-submitted: #7c3aed;
 
   --radius: 10px;
   --space-1: 4px;
@@ -201,6 +202,7 @@ main {
 .status-dot.verified { background: var(--color-success); }
 .status-dot.in_progress { background: var(--color-accent); }
 .status-dot.not_started { background: var(--color-grey-dot); }
+.status-dot.submitted { background: var(--color-submitted); }
 
 table.kb-table {
   width: 100%;

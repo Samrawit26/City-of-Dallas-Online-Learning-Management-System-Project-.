@@ -76,7 +76,10 @@ function fmtDate(iso) {
   if (!iso) return "unknown";
   const d = new Date(iso);
   if (isNaN(d)) return iso;
-  return d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
+  // Date-only strings (e.g. "2026-11-20") parse as UTC midnight; format them
+  // in UTC too, so they read as the same calendar day in every timezone.
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(iso);
+  return d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric", timeZone: dateOnly ? "UTC" : undefined });
 }
 
 function relativeAge(iso) {
