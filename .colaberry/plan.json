@@ -70,7 +70,11 @@
       ]
     },
     { "id": "STORY-001", "title": "Implement User Management System", "release": "r0", "narrative": null, "due_on": "2026-11-17", "due_baseline_on": "2026-11-17", "points_possible": null, "acceptance_criteria": [] },
-    { "id": "STORY-002", "title": "Ensure Compliance with City Codes", "release": "r0", "narrative": null, "due_on": "2026-11-17", "due_baseline_on": "2026-11-17", "points_possible": null, "acceptance_criteria": [] },
+    { "id": "STORY-002", "title": "Ensure Compliance with City Codes", "release": "r0", "narrative": "As a contractor, I want to ensure compliance with City codes, so that I meet legal requirements.", "due_on": "2026-11-17", "due_baseline_on": "2026-11-17", "points_possible": null, "acceptance_criteria": [
+      "Given the LMS, when it is audited, then it should comply with all applicable City codes.",
+      "Given a compliance requirement, when it changes, then the system should update to reflect the change.",
+      "Trust: Compliance changes are logged and auditable."
+    ] },
     { "id": "STORY-003", "title": "Generate Initial Reports", "release": "r0", "narrative": null, "due_on": "2026-11-18", "due_baseline_on": "2026-11-18", "points_possible": null, "acceptance_criteria": [] },
     { "id": "STORY-012", "title": "Obtain Necessary Permits and Disclose Conflicts", "release": "r0", "narrative": null, "due_on": "2026-11-19", "due_baseline_on": "2026-11-19", "points_possible": null, "acceptance_criteria": [] },
     { "id": "STORY-013", "title": "Implement Escalation Matrix and Termination Protocols", "release": "r0", "narrative": null, "due_on": "2026-11-20", "due_baseline_on": "2026-11-20", "points_possible": null, "acceptance_criteria": [] },

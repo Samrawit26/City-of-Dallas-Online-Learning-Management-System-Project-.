@@ -11,6 +11,14 @@
         { "text": "Given the Command Center, when any tab is shown, then .colaberry/manifest.json is committed in this repo and every tab shows how old that data is and warns when the age exceeds a week.", "passed": true },
         { "text": "Trust — no tab shows a number, a connection or a result the project has not actually produced.", "passed": true }
       ]
+    },
+    {
+      "id": "STORY-002",
+      "criteria": [
+        { "text": "Given the LMS, when it is audited, then it should comply with all applicable City codes.", "passed": false },
+        { "text": "Given a compliance requirement, when it changes, then the system should update to reflect the change.", "passed": false },
+        { "text": "Trust: Compliance changes are logged and auditable.", "passed": false }
+      ]
     }
   ]
 }
