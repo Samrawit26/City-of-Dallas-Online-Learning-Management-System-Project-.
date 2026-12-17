@@ -16,8 +16,8 @@
       "id": "STORY-002",
       "criteria": [
         { "text": "Given the LMS, when it is audited, then it should comply with all applicable City codes.", "passed": false },
-        { "text": "Given a compliance requirement, when it changes, then the system should update to reflect the change.", "passed": false },
-        { "text": "Trust: Compliance changes are logged and auditable.", "passed": false }
+        { "text": "Given a compliance requirement, when it changes, then the system should update to reflect the change.", "passed": true },
+        { "text": "Trust: Compliance changes are logged and auditable.", "passed": true }
       ]
     }
   ]
