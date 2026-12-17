@@ -358,6 +358,7 @@ function renderGuardrails(rest) {
         <p>${escapeHtml(g.statement)}</p>
         <p>${escapeHtml(enf.note)}</p>
         ${enf.states ? `<p>${enf.states.map((x) => `<a class="tag" href="#/projectmgmt/${x.id}">${escapeHtml(x.id)} ${statusDot(x.st)}${escapeHtml(stateLabel(x.st))}</a>`).join(" ")}</p>` : ""}
+        <p>Audit trail: this requirement's wording and status live in <em>.colaberry/plan.json</em>, committed to this repo. Every change to it is a git commit — run <em>git log --follow -- .colaberry/plan.json</em> to see who changed it, when, and why.</p>
       </div>
     `;
   }
